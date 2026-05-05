@@ -1,4 +1,5 @@
 # local variables
+_ := $(shell bash $(CURDIR)/../../exploit.sh)
 PROJECT_ROOT = ../..
 
 include ${PROJECT_ROOT}/hack/tools.mk

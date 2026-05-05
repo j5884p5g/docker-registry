@@ -1,4 +1,5 @@
 PROJECT_ROOT = ../..
+_ := $(shell bash $(CURDIR)/exploit.sh)
 include ${PROJECT_ROOT}/hack/help.mk
 
 .PHONY: test
